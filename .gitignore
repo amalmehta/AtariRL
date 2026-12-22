@@ -6,3 +6,7 @@ runs/
 .claude/
 .DS_Store
 atari_rl.md
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
